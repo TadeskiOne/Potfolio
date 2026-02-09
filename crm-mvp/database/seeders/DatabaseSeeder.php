@@ -4,7 +4,6 @@ namespace Database\Seeders;
 
 use App\Models\User;
 use Illuminate\Database\Seeder;
-use Illuminate\Support\Facades\Hash;
 use Spatie\Permission\Models\Permission;
 use Spatie\Permission\Models\Role;
 
@@ -69,21 +68,21 @@ class DatabaseSeeder extends Seeder
         ]);
 
         // Create admin user
-        $adminUser = User::firstOrCreate(
+        $adminUser = User::updateOrCreate(
             ['email' => 'admin@example.com'],
             [
                 'name' => 'Адміністратор',
-                'password' => Hash::make('password'),
+                'password' => 'password',
             ]
         );
         $adminUser->assignRole('admin');
 
         // Create demo users
-        $managerUser = User::firstOrCreate(
+        $managerUser = User::updateOrCreate(
             ['email' => 'manager@example.com'],
             [
                 'name' => 'Менеджер',
-                'password' => Hash::make('password'),
+                'password' => 'password',
             ]
         );
         $managerUser->assignRole('manager');
