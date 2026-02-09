@@ -12,6 +12,14 @@ import UsersPage from '@/pages/UsersPage';
 import SettingsPage from '@/pages/SettingsPage';
 import LoadingSpinner from '@/components/ui/LoadingSpinner';
 
+// CMS Pages
+import PagesListPage from '@/pages/cms/PagesListPage';
+import PageEditorPage from '@/pages/cms/PageEditorPage';
+import MediaLibraryPage from '@/pages/cms/MediaLibraryPage';
+import MenusPage from '@/pages/cms/MenusPage';
+import ThemeSettingsPage from '@/pages/cms/ThemeSettingsPage';
+import SiteSettingsPage from '@/pages/cms/SiteSettingsPage';
+
 function PrivateRoute({ children }) {
     const { user, isLoading } = useAuth();
 
@@ -49,6 +57,15 @@ export default function App() {
                                 <Route path="/products" element={<ProductsPage />} />
                                 <Route path="/users" element={<UsersPage />} />
                                 <Route path="/settings" element={<SettingsPage />} />
+
+                                {/* CMS Routes */}
+                                <Route path="/cms/pages" element={<PagesListPage />} />
+                                <Route path="/cms/pages/create" element={<PageEditorPage />} />
+                                <Route path="/cms/pages/:id/edit" element={<PageEditorPage />} />
+                                <Route path="/cms/media" element={<MediaLibraryPage />} />
+                                <Route path="/cms/menus" element={<MenusPage />} />
+                                <Route path="/cms/themes" element={<ThemeSettingsPage />} />
+                                <Route path="/cms/site-settings" element={<SiteSettingsPage />} />
                             </Routes>
                         </Layout>
                     </PrivateRoute>

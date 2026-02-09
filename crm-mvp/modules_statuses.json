@@ -3,5 +3,6 @@
     "Customer": true,
     "Order": true,
     "Product": true,
-    "Dashboard": true
+    "Dashboard": true,
+    "Cms": true
 }

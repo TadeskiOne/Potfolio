@@ -7,4 +7,5 @@ return [
     Modules\Product\Providers\ProductServiceProvider::class,
     Modules\Order\Providers\OrderServiceProvider::class,
     Modules\Dashboard\Providers\DashboardServiceProvider::class,
+    Modules\Cms\Providers\CmsServiceProvider::class,
 ];

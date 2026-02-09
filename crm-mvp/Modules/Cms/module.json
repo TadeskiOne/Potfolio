@@ -1,0 +1,9 @@
+{
+    "name": "Cms",
+    "alias": "cms",
+    "description": "CMS module for managing pages, media, menus, themes and site settings",
+    "keywords": ["cms", "pages", "media", "menus", "themes"],
+    "priority": 0,
+    "providers": [],
+    "files": []
+}
