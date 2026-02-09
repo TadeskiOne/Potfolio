@@ -31,6 +31,7 @@
             "Modules\\Product\\": "Modules/Product/app/",
             "Modules\\Order\\": "Modules/Order/app/",
             "Modules\\Dashboard\\": "Modules/Dashboard/app/",
+            "Modules\\Cms\\": "Modules/Cms/app/",
             "Database\\Factories\\": "database/factories/",
             "Database\\Seeders\\": "database/seeders/"
         }
